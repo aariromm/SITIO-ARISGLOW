@@ -1,0 +1,946 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aris Glow — Catálogo de Belleza 2025</title>
+<meta name="description" content="Descubrí nuestra línea de skincare y belleza. Productos coreanos, nacionales e importados por pedido. Consultanos por WhatsApp." />
+<meta name="theme-color" content="#0d1529" />
+<meta property="og:title" content="Aris Glow — Catálogo 2025" />
+<meta property="og:description" content="Skincare y belleza con estética griega clásica. K-Beauty, productos nacionales e importados por pedido." />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="es_AR" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Aris Glow — Catálogo 2025" />
+<meta name="twitter:description" content="Skincare y belleza. Consultanos por WhatsApp." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg-main:#0d1529;--bg-dark:#0a1020;--bg-card:#111e3a;--bg-mid:#1a2547;
+  --gold:#c9a227;--gold-50:rgba(201,162,39,0.5);--gold-30:rgba(201,162,39,0.3);--gold-20:rgba(201,162,39,0.2);--gold-10:rgba(201,162,39,0.1);
+  --text-main:#e8dfc0;--text-sec:#8a9bbf;--text-muted:#6a7a9a;--text-dark:#3a4a6a;
+  --wa-green:#25D366;--footer-bg:#080e1c;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',sans-serif;background:var(--bg-main);color:var(--text-main);overflow-x:hidden;line-height:1.5}
+img{display:block;max-width:100%}
+button{font-family:inherit}
+
+/* ===== HEADER ===== */
+.ag-header{
+  position:sticky;top:0;z-index:50;
+  background:linear-gradient(135deg,#0a1020ee,#1a2547ee,#0d1529ee);
+  border-bottom:1px solid rgba(201,162,39,0.25);
+  padding:14px 32px;height:70px;
+  display:flex;align-items:center;justify-content:space-between;
+  transition:background 0.3s,backdrop-filter 0.3s;
+}
+.ag-header.scrolled{
+  background:linear-gradient(135deg,#0a1020dd,#1a2547dd,#0d1529dd);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+}
+.ag-header-left{display:flex;align-items:center;gap:14px}
+.ag-logo-circle{
+  width:54px;height:54px;border-radius:50%;flex-shrink:0;
+  border:1.5px solid var(--gold);background:var(--bg-mid);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Cormorant Garamond',serif;font-size:10px;font-weight:700;
+  color:var(--gold);letter-spacing:1px;text-align:center;line-height:1.2;
+}
+.ag-brand-name{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;color:var(--gold);letter-spacing:2px}
+.ag-tagline{font-size:11px;color:var(--text-sec);letter-spacing:3px;text-transform:uppercase;margin-top:2px}
+.ag-header-right{font-size:11px;color:rgba(201,162,39,0.6);letter-spacing:3px;text-transform:uppercase;text-align:right;line-height:1.5}
+
+/* ===== HERO ===== */
+.ag-hero{
+  padding:64px 32px 48px;text-align:center;
+  background:linear-gradient(180deg,var(--bg-mid),var(--bg-main));
+  border-bottom:1px solid rgba(201,162,39,0.18);
+}
+.ag-hero-title{
+  font-family:'Cormorant Garamond',serif;font-size:48px;font-weight:300;
+  color:var(--gold);letter-spacing:3px;line-height:1.15;
+}
+.ag-hero-line{width:60px;height:1px;background:var(--gold);margin:18px auto}
+.ag-hero-sub{font-size:13px;color:var(--text-sec);text-transform:uppercase;letter-spacing:2px}
+
+/* ===== FILTERS ===== */
+.ag-filters{
+  position:sticky;top:70px;z-index:40;
+  background:rgba(10,16,32,0.93);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(201,162,39,0.15);
+  padding:14px 32px 16px;
+}
+.ag-filter-label{font-size:10px;color:rgba(201,162,39,0.6);text-transform:uppercase;letter-spacing:3px;margin-bottom:10px}
+.ag-filter-pills{display:flex;flex-wrap:wrap;gap:8px;position:relative}
+.ag-pill{
+  background:var(--bg-card);border:1px solid var(--gold-20);color:var(--text-sec);
+  border-radius:24px;padding:7px 18px;font-size:12px;cursor:pointer;
+  transition:border-color 0.2s,color 0.2s,background 0.2s;
+  white-space:nowrap;
+}
+.ag-pill:hover{border-color:rgba(201,162,39,0.6);color:var(--text-main)}
+.ag-pill.active{background:var(--gold);border-color:var(--gold);color:var(--bg-dark);font-weight:500}
+
+.ag-filter-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.ag-search-wrap{position:relative;margin-left:auto}
+.ag-search-icon{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:14px;height:14px;color:var(--text-dark);pointer-events:none}
+.ag-search-input{
+  background:transparent;border:1px solid rgba(201,162,39,0.25);border-radius:24px;
+  padding:7px 16px 7px 36px;font-family:'Jost',sans-serif;font-size:12px;
+  color:var(--text-main);width:200px;outline:none;
+  transition:border-color 0.2s,width 0.2s;
+}
+.ag-search-input::placeholder{color:var(--text-dark)}
+.ag-search-input:focus{border-color:rgba(201,162,39,0.6);width:240px}
+
+.ag-sort-select{
+  background:var(--bg-card);border:1px solid rgba(201,162,39,0.25);border-radius:8px;
+  color:var(--text-sec);font-family:'Jost',sans-serif;font-size:11px;
+  padding:5px 10px;cursor:pointer;outline:none;
+}
+.ag-sort-select option{background:var(--bg-card);color:var(--text-sec)}
+
+/* ===== SECTION TITLE ===== */
+.ag-section{padding:48px 32px 0;scroll-margin-top:140px}
+.ag-section-head{
+  display:flex;align-items:center;justify-content:space-between;
+  padding-bottom:14px;border-bottom:1px solid rgba(201,162,39,0.12);margin-bottom:28px;
+}
+.ag-section-title{font-family:'Cormorant Garamond',serif;font-size:13px;color:var(--text-main);text-transform:uppercase;letter-spacing:5px}
+.ag-section-title .ag-star{color:var(--gold);margin-right:8px}
+.ag-section-count{font-family:'Jost',sans-serif;font-size:11px;color:rgba(201,162,39,0.4);letter-spacing:1px}
+.ag-section-empty{
+  text-align:center;padding:32px;border:1px dashed rgba(201,162,39,0.15);
+  border-radius:12px;font-size:13px;color:var(--text-dark);letter-spacing:1px;
+  margin:0 32px 48px;
+}
+
+/* ===== PRODUCT GRID ===== */
+.ag-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+  gap:20px;padding:0 32px 48px;justify-content:center;max-width:1200px;margin:0 auto;
+}
+@keyframes fadeInCard{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+.ag-card{
+  background:var(--bg-card);border:1px solid var(--gold-20);border-radius:14px;
+  overflow:hidden;cursor:pointer;
+  transition:transform 0.25s,border-color 0.25s,box-shadow 0.25s,opacity 0.15s ease;
+  max-width:380px;width:100%;justify-self:center;
+}
+.ag-card.fading-out{opacity:0}
+.ag-card.fading-in{opacity:0;animation:fadeInCard 0.2s ease forwards}
+.ag-card:hover{transform:translateY(-5px);border-color:var(--gold);box-shadow:0 16px 48px rgba(201,162,39,0.12)}
+.ag-card-img{
+  height:200px;width:100%;display:flex;align-items:center;justify-content:center;
+  overflow:hidden;position:relative;
+}
+.ag-card-img img{width:100%;height:100%;object-fit:cover}
+.ag-card-img .ag-emoji-fallback{font-size:52px}
+.ag-card-body{padding:16px 18px 14px}
+.ag-card-brand{font-size:10px;color:rgba(201,162,39,0.7);text-transform:uppercase;letter-spacing:2.5px;margin-bottom:6px}
+.ag-card-name{font-family:'Cormorant Garamond',serif;font-size:19px;color:var(--text-main);font-weight:600;line-height:1.3;margin-bottom:6px}
+.ag-card-hint{font-size:11px;color:var(--text-muted);margin-bottom:14px}
+.ag-card-footer{border-top:1px solid var(--gold-10);padding-top:12px;display:flex;justify-content:space-between;align-items:center}
+.ag-price-pill{background:var(--gold);color:var(--bg-dark);border-radius:20px;padding:5px 14px;font-size:13px;font-weight:500}
+.ag-card-view{font-size:11px;color:rgba(201,162,39,0.6)}
+.ag-badge-new{
+  position:absolute;top:10px;right:10px;
+  background:linear-gradient(135deg,#c9a227,#e8c84a);
+  color:#0a1020;font-family:'Jost',sans-serif;font-size:9px;font-weight:700;
+  text-transform:uppercase;letter-spacing:1.5px;
+  padding:4px 10px;border-radius:10px;
+}
+
+/* ===== PEDIDO SECTION ===== */
+.ag-pedido-section{
+  background:linear-gradient(180deg,var(--bg-dark),var(--bg-main));
+  border-top:1px solid rgba(201,162,39,0.18);padding:48px 0 0;
+  scroll-margin-top:140px;
+}
+.ag-pedido-header{padding:0 32px}
+.ag-pedido-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px;margin-bottom:20px}
+.ag-badge-imported{
+  background:var(--gold-10);border:1px solid var(--gold-30);color:var(--gold);
+  border-radius:6px;padding:3px 10px;font-size:10px;text-transform:uppercase;letter-spacing:2px;
+}
+.ag-pause-hint{font-size:11px;color:var(--text-dark)}
+
+/* ===== CAROUSEL ===== */
+.ag-carousel-wrap{overflow:hidden;width:100%;position:relative;cursor:default;padding-left:32px}
+.ag-carousel-track{display:flex;gap:16px;width:fit-content}
+.ag-carousel-track.animating{animation:scrollCards 28s linear infinite}
+.ag-carousel-wrap:hover .carousel-track-anim{animation-play-state:paused!important}
+.ag-carousel-track.static{width:100%;flex-wrap:wrap;justify-content:center}
+@keyframes scrollCards{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes progressBar{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.ag-carousel-progress{
+  width:120px;height:2px;background:rgba(201,162,39,0.15);
+  border-radius:2px;margin:16px auto 0;overflow:hidden;
+}
+.ag-carousel-progress-bar{
+  width:100%;height:100%;background:var(--gold);
+  animation:progressBar 28s linear infinite;
+}
+.ag-carousel-wrap:hover ~ .ag-carousel-progress .ag-carousel-progress-bar,
+.ag-carousel-wrap:hover + .ag-carousel-progress .ag-carousel-progress-bar{
+  animation-play-state:paused;
+}
+
+.ag-pedido-card{
+  width:200px;flex-shrink:0;background:var(--bg-card);
+  border:1px solid rgba(201,162,39,0.25);border-radius:12px;overflow:hidden;
+  cursor:pointer;transition:transform 0.25s,border-color 0.25s,box-shadow 0.25s;
+}
+.ag-pedido-card:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 12px 36px rgba(201,162,39,0.15)}
+.ag-pedido-card-img{
+  height:140px;background:linear-gradient(135deg,var(--bg-mid),var(--bg-dark));
+  display:flex;align-items:center;justify-content:center;font-size:44px;position:relative;
+  border-bottom:1px solid rgba(201,162,39,0.12);
+}
+.ag-pedido-badge{
+  position:absolute;top:10px;right:10px;background:var(--gold);color:var(--bg-dark);
+  font-size:9px;font-weight:600;text-transform:uppercase;letter-spacing:1px;
+  padding:3px 8px;border-radius:10px;
+}
+.ag-pedido-card-body{padding:12px 14px}
+.ag-pedido-card-name{font-family:'Cormorant Garamond',serif;font-size:16px;color:var(--text-main);font-weight:600;margin-bottom:4px;line-height:1.3}
+.ag-pedido-card-origin{font-size:10px;color:rgba(201,162,39,0.6);margin-bottom:8px}
+.ag-pedido-card-price{font-size:13px;color:var(--gold);font-weight:500}
+
+/* ===== CTA ===== */
+.ag-cta-wrap{text-align:center;padding:32px}
+.ag-cta-text{font-size:13px;color:var(--text-sec);margin-bottom:16px;letter-spacing:1px}
+.ag-cta-btn{
+  display:inline-flex;align-items:center;gap:10px;
+  border:1px solid var(--gold);color:var(--gold);background:transparent;
+  border-radius:8px;padding:12px 28px;font-size:14px;cursor:pointer;transition:0.2s;
+}
+.ag-cta-btn:hover{background:var(--gold);color:var(--bg-dark)}
+.ag-cta-btn:hover svg path{fill:var(--bg-dark)}
+.ag-cta-btn svg{flex-shrink:0}
+
+/* ===== MODAL ===== */
+@keyframes modalIn{from{opacity:0;transform:scale(0.95) translateY(8px)}to{opacity:1;transform:scale(1) translateY(0)}}
+@keyframes modalOut{from{opacity:1;transform:scale(1) translateY(0)}to{opacity:0;transform:scale(0.95) translateY(8px)}}
+@keyframes overlayIn{from{opacity:0}to{opacity:1}}
+@keyframes overlayOut{from{opacity:1}to{opacity:0}}
+.ag-modal-overlay{
+  position:fixed;inset:0;background:rgba(0,0,0,0.75);z-index:200;
+  display:none;align-items:center;justify-content:center;padding:16px;
+}
+.ag-modal-overlay.open{display:flex;animation:overlayIn 0.2s ease-out forwards}
+.ag-modal-overlay.closing{animation:overlayOut 0.18s ease-in forwards}
+.ag-modal{
+  background:var(--bg-card);border:1px solid rgba(201,162,39,0.3);border-radius:16px;
+  max-width:560px;width:100%;max-height:90vh;overflow-y:auto;position:relative;
+  animation:modalIn 0.2s ease-out forwards;
+}
+.ag-modal.closing{animation:modalOut 0.18s ease-in forwards}
+.ag-modal-close{
+  position:absolute;top:16px;right:16px;z-index:5;
+  background:var(--gold-10);border:1px solid var(--gold-20);color:var(--gold);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:16px;
+  display:flex;align-items:center;justify-content:center;transition:0.2s;line-height:1;
+}
+.ag-modal-close:hover{background:var(--gold);color:var(--bg-dark)}
+.ag-modal-img{
+  height:240px;width:100%;display:flex;align-items:center;justify-content:center;
+  border-bottom:1px solid rgba(201,162,39,0.15);overflow:hidden;
+}
+.ag-modal-img img{width:100%;height:100%;object-fit:contain;padding:24px}
+.ag-modal-img .ag-emoji-big{font-size:72px}
+.ag-modal-body{padding:28px 32px}
+.ag-modal-brand{font-size:11px;color:rgba(201,162,39,0.6);text-transform:uppercase;letter-spacing:3px;margin-bottom:6px}
+.ag-modal-badge-new{
+  display:inline-block;margin-left:10px;
+  background:linear-gradient(135deg,#c9a227,#e8c84a);
+  color:#0a1020;font-family:'Jost',sans-serif;font-size:9px;font-weight:700;
+  text-transform:uppercase;letter-spacing:1.5px;
+  padding:3px 8px;border-radius:8px;vertical-align:middle;
+}
+.ag-modal-name{font-family:'Cormorant Garamond',serif;font-size:30px;color:var(--gold);font-weight:600;line-height:1.2;margin-bottom:8px}
+.ag-modal-price{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--text-main);font-weight:300;margin-bottom:4px}
+.ag-modal-origin-badge{
+  display:inline-block;background:rgba(201,162,39,0.08);border:1px solid rgba(201,162,39,0.25);
+  color:var(--gold);border-radius:6px;padding:3px 10px;font-size:10px;
+  text-transform:uppercase;letter-spacing:1px;margin-top:6px;
+}
+.ag-modal-divider{width:40px;height:1px;background:var(--gold);opacity:0.4;margin:18px 0}
+.ag-modal-skintype{
+  background:var(--bg-main);border:1px solid rgba(201,162,39,0.2);border-radius:10px;
+  padding:14px 16px;display:flex;gap:10px;margin-bottom:18px;
+}
+.ag-modal-skintype-icon{font-size:20px;flex-shrink:0}
+.ag-modal-skintype-label{font-size:9px;color:rgba(201,162,39,0.6);text-transform:uppercase;letter-spacing:2px;margin-bottom:4px}
+.ag-modal-skintype-value{font-size:13px;color:var(--text-main);line-height:1.6}
+.ag-modal-desc{font-size:13px;color:var(--text-sec);line-height:2;margin:18px 0}
+.ag-modal-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.ag-modal-tag{
+  background:var(--bg-mid);border:1px solid rgba(201,162,39,0.2);color:rgba(201,162,39,0.7);
+  border-radius:20px;padding:5px 14px;font-size:11px;
+}
+.ag-btn-wa{
+  width:100%;background:var(--wa-green);color:white;border:none;border-radius:10px;
+  padding:14px;font-size:14px;font-weight:500;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;gap:8px;transition:filter 0.2s;
+}
+.ag-btn-wa:hover{filter:brightness(1.08)}
+.ag-btn-close-modal{
+  width:100%;background:var(--bg-mid);color:var(--text-sec);
+  border:1px solid rgba(201,162,39,0.2);border-radius:10px;
+  padding:12px;font-size:13px;cursor:pointer;margin-top:10px;transition:0.2s;
+}
+.ag-btn-close-modal:hover{color:var(--text-main);border-color:rgba(201,162,39,0.4)}
+
+/* ===== FLOATING WA ===== */
+.ag-float-wa{
+  position:fixed;bottom:24px;right:24px;z-index:100;
+  width:56px;height:56px;border-radius:50%;background:var(--wa-green);
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 4px 20px rgba(37,211,102,0.35);border:none;cursor:pointer;
+  transition:transform 0.2s;
+}
+.ag-float-wa:hover{transform:scale(1.1)}
+.ag-float-label{
+  position:fixed;bottom:88px;right:16px;z-index:99;
+  background:var(--bg-mid);border:1px solid rgba(201,162,39,0.25);
+  color:var(--text-main);border-radius:8px;padding:6px 12px;font-size:12px;
+  white-space:nowrap;pointer-events:none;
+}
+
+/* ===== BACK TO TOP ===== */
+.ag-back-top{
+  position:fixed;bottom:24px;left:24px;z-index:100;
+  width:44px;height:44px;opacity:0;transition:opacity 0.3s;pointer-events:none;
+}
+.ag-back-top.visible{opacity:1;pointer-events:auto}
+.ag-back-top-btn{
+  width:44px;height:44px;border-radius:50%;
+  background:var(--bg-mid);border:1px solid rgba(201,162,39,0.4);
+  color:var(--gold);cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  font-size:20px;transition:background 0.2s,transform 0.2s;
+}
+.ag-back-top-btn:hover{background:var(--gold-10);transform:scale(1.08)}
+
+/* ===== FOOTER ===== */
+.ag-footer{
+  background:var(--footer-bg);border-top:1px solid rgba(201,162,39,0.15);
+  padding:40px 32px;text-align:center;
+}
+.ag-footer-brand{font-family:'Cormorant Garamond',serif;font-size:22px;color:rgba(201,162,39,0.6);letter-spacing:6px;margin-bottom:10px}
+.ag-footer-line{width:40px;height:1px;background:rgba(201,162,39,0.3);margin:12px auto}
+.ag-footer-text{font-size:11px;color:var(--text-dark);text-transform:uppercase;letter-spacing:2px}
+
+/* ===== HIDDEN ===== */
+.hidden{display:none!important}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){
+  .ag-grid{grid-template-columns:repeat(2,1fr);padding:0 20px 48px}
+  .ag-section{padding:36px 20px 0}
+  .ag-pedido-header{padding:0 20px}
+  .ag-cta-wrap{padding:24px 20px}
+  .ag-section-empty{margin:0 20px 36px}
+}
+@media(max-width:600px){
+  .ag-header{padding:12px 16px}
+  .ag-tagline{display:none}
+  .ag-header-right{display:none}
+  .ag-filters{top:70px;padding:12px 16px}
+  .ag-filter-pills{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .ag-filter-pills::-webkit-scrollbar{display:none}
+  .ag-filter-pills::before{content:'';position:absolute;left:0;top:0;bottom:0;width:32px;background:linear-gradient(to right,#0a1020,transparent);z-index:1;pointer-events:none}
+  .ag-filter-pills::after{content:'';position:absolute;right:0;top:0;bottom:0;width:32px;background:linear-gradient(to left,#0a1020,transparent);z-index:1;pointer-events:none}
+  .ag-filter-row{flex-direction:column;align-items:stretch}
+  .ag-search-wrap{margin-left:0;margin-top:8px}
+  .ag-search-input{width:100%}
+  .ag-search-input:focus{width:100%}
+  .ag-grid{grid-template-columns:1fr;padding:0 12px 36px}
+  .ag-section{padding:32px 12px 0}
+  .ag-section-empty{margin:0 12px 32px}
+  .ag-hero{padding:40px 16px 32px}
+  .ag-hero-title{font-size:32px}
+  .ag-pedido-header{padding:0 12px}
+  .ag-cta-wrap{padding:20px 12px}
+  .ag-modal{max-height:95vh;border-radius:16px 16px 0 0}
+  .ag-modal-body{padding:20px 18px}
+  .ag-float-label{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="ag-header" id="ag-header">
+  <div class="ag-header-left">
+    <div class="ag-logo-circle">ARIS<br>GLOW</div>
+    <div>
+      <div class="ag-brand-name">Aris Glow</div>
+      <div class="ag-tagline">Belleza que trasciende</div>
+    </div>
+  </div>
+  <div class="ag-header-right">CATÁLOGO<br>2025</div>
+</header>
+
+<!-- HERO -->
+<section class="ag-hero">
+  <h1 class="ag-hero-title">Glow / Essentials</h1>
+  <div class="ag-hero-line"></div>
+  <p class="ag-hero-sub">Descubrí nuestra línea de cuidado personal</p>
+</section>
+
+<!-- FILTERS -->
+<div class="ag-filters" id="ag-filters">
+  <div class="ag-filter-label">✦ Filtrar por marca</div>
+  <div class="ag-filter-row">
+    <div class="ag-filter-pills" id="filter-pills"></div>
+    <div class="ag-search-wrap">
+      <svg class="ag-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="text" class="ag-search-input" id="search-input" placeholder="Buscar producto...">
+    </div>
+  </div>
+</div>
+
+<!-- COLECCIÓN PIEL -->
+<section class="ag-section" id="section-skin">
+  <div class="ag-section-head">
+    <div style="display:flex;align-items:center;gap:12px">
+      <h2 class="ag-section-title"><span class="ag-star">✦</span>Colección Piel</h2>
+      <span class="ag-section-count" id="count-skin"></span>
+    </div>
+    <select class="ag-sort-select" id="sort-skin">
+      <option value="">Ordenar</option>
+      <option value="price-asc">Menor precio</option>
+      <option value="price-desc">Mayor precio</option>
+      <option value="name-asc">Nombre A→Z</option>
+      <option value="name-desc">Nombre Z→A</option>
+    </select>
+  </div>
+</section>
+<div class="ag-grid" id="grid-skin"></div>
+<div class="ag-section-empty hidden" id="empty-skin">No hay productos de esta marca en Colección Piel</div>
+
+<!-- COLECCIÓN CUERPO -->
+<section class="ag-section" id="section-body">
+  <div class="ag-section-head">
+    <div style="display:flex;align-items:center;gap:12px">
+      <h2 class="ag-section-title"><span class="ag-star">✦</span>Colección Cuerpo</h2>
+      <span class="ag-section-count" id="count-body"></span>
+    </div>
+    <select class="ag-sort-select" id="sort-body">
+      <option value="">Ordenar</option>
+      <option value="price-asc">Menor precio</option>
+      <option value="price-desc">Mayor precio</option>
+      <option value="name-asc">Nombre A→Z</option>
+      <option value="name-desc">Nombre Z→A</option>
+    </select>
+  </div>
+</section>
+<div class="ag-grid" id="grid-body"></div>
+<div class="ag-section-empty hidden" id="empty-body">No hay productos de esta marca en Colección Cuerpo</div>
+
+<!-- PRODUCTOS POR PEDIDO -->
+<section class="ag-pedido-section" id="section-pedido">
+  <div class="ag-pedido-header">
+    <div class="ag-section-head" style="padding:0 0 14px;border-bottom:1px solid rgba(201,162,39,0.12);margin-bottom:0">
+      <h2 class="ag-section-title"><span class="ag-star">✦</span>Productos por Pedido</h2>
+      <span class="ag-section-count" id="count-pedido"></span>
+    </div>
+    <div class="ag-pedido-meta">
+      <span class="ag-badge-imported">Importados</span>
+      <span class="ag-pause-hint">Pasá el mouse para pausar</span>
+    </div>
+  </div>
+
+  <div class="ag-carousel-wrap" id="carousel-wrap">
+    <div class="ag-carousel-track" id="carousel-track"></div>
+  </div>
+  <div class="ag-carousel-progress hidden" id="carousel-progress">
+    <div class="ag-carousel-progress-bar" id="carousel-progress-bar"></div>
+  </div>
+  <div class="ag-section-empty hidden" id="empty-pedido" style="margin:0 32px"></div>
+
+  <div class="ag-cta-wrap" id="pedido-cta">
+    <p class="ag-cta-text">¿Te interesa alguno de estos productos?</p>
+    <a class="ag-cta-btn" href="https://wa.me/543704049794?text=Hola!%20Me%20interesan%20los%20productos%20por%20pedido%20de%20Aris%20Glow" target="_blank" rel="noopener">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Hacé clic acá
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="ag-footer">
+  <div class="ag-footer-brand">ARIS GLOW</div>
+  <div class="ag-footer-line"></div>
+  <p class="ag-footer-text">Contactanos por WhatsApp para consultas y pedidos</p>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<div class="ag-back-top" id="back-top">
+  <button class="ag-back-top-btn" aria-label="Volver arriba">↑</button>
+</div>
+<a class="ag-float-wa" href="https://wa.me/543704049794?text=Hola!%20Quisiera%20consultar%20sobre%20los%20productos%20de%20Aris%20Glow%20%F0%9F%8C%9F" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+<div class="ag-float-label">¡Consultanos!</div>
+
+<!-- MODAL -->
+<div class="ag-modal-overlay" id="modal-overlay">
+  <div class="ag-modal" id="modal">
+    <button class="ag-modal-close" id="modal-close">&times;</button>
+    <div class="ag-modal-img" id="modal-img"></div>
+    <div class="ag-modal-body">
+      <div class="ag-modal-brand" id="modal-brand"></div>
+      <div class="ag-modal-name" id="modal-name"></div>
+      <div class="ag-modal-price" id="modal-price"></div>
+      <div id="modal-origin"></div>
+      <div class="ag-modal-divider"></div>
+      <div id="modal-skintype"></div>
+      <div class="ag-modal-desc" id="modal-desc"></div>
+      <div class="ag-modal-tags" id="modal-tags"></div>
+      <button class="ag-btn-wa" id="modal-wa-btn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Consultar por WhatsApp
+      </button>
+      <button class="ag-btn-close-modal" id="modal-close-btn">Cerrar</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  var WA = '543704049794';
+
+  var skinProducts = [
+    {
+      name:'Poremizing Quick Clay Stick Mask', brand:'SKIN1004', price:'$39.500',
+      img:'./img/skin1004-clay-mask.jpg', imgBg:'#f9e8ee', emoji:'🧴',
+      skinType:'Piel mixta, grasa y con tendencia acneica. También apta para piel sensible gracias a la Centella Asiática.',
+      skinTypeIcon:'🌿',
+      desc:'Máscara arcilla en stick con Centella Asiática pura de Madagascar. Absorbe sebo e impurezas, minimiza poros en 10-15 min. Usar 2-3 veces por semana. Propiedades calmantes y antiinflamatorias.',
+      tags:['Poros minimizados','Centella Asiática','Sin fragancia','Vegano','K-Beauty']
+    },
+    {
+      name:'345 Relief Cream', brand:'Dr. Althea', price:'$60.500',
+      img:'./img/dr-althea-relief-cream.jpg', imgBg:'#f0ede8', emoji:'🌸',
+      skinType:'Todo tipo de piel, especialmente sensible, reactiva o con rojeces.',
+      skinTypeIcon:'🌸',
+      desc:'Crema multiacción con Niacinamida alta concentración, extracto de Hibiscus y cactus Opuntia. Restaura barrera cutánea. Sin fragancia artificial. Textura ligera, absorción rápida. Apta mañana y noche.',
+      tags:['Niacinamida','Sin fragancia','Barrera cutánea','Antiinflamatoria','K-Beauty'],
+      isNew:true
+    },
+    {
+      name:'Red Succinic Acid Peeling Pad', brand:'Medicube', price:'$53.000',
+      img:'./img/medicube-peeling-pad.jpg', imgBg:'#fde8e8', emoji:'✨',
+      skinType:'Piel opaca, con textura irregular, manchas o poros. Normal, mixta y grasa. No recomendada para piel muy seca o con heridas activas.',
+      skinTypeIcon:'✨',
+      desc:'Pad doble textura con ácido succínico 0.5%, pantenol 0.5% y niacinamida 2%. Exfolia y calma. 70 unidades. Sin enjuagar. Usar 3x semana en rutina nocturna. Resultados en 4 semanas.',
+      tags:['Ácido Succínico','Niacinamida 2%','Exfoliación química','70 unidades','Sin enjuagar'],
+      isNew:true
+    }
+  ];
+
+  var bodyProducts = [
+    {
+      name:'Clear Mist', brand:'Aris Glow', price:'$4.800',
+      imgBg:'#1a2547', emoji:'✨',
+      skinType:'Información disponible próximamente', skinTypeIcon:'💧',
+      desc:'Este producto de Aris Glow estará disponible muy pronto. Consultanos por WhatsApp para más información o para reservar el tuyo.',
+      tags:['Aris Glow','Próximamente','Edición limitada']
+    },
+    {
+      name:'Velvet Oil', brand:'Aris Glow', price:'$9.100',
+      imgBg:'#1a2547', emoji:'🌿',
+      skinType:'Información disponible próximamente', skinTypeIcon:'🌿',
+      desc:'Este producto de Aris Glow estará disponible muy pronto. Consultanos por WhatsApp para más información o para reservar el tuyo.',
+      tags:['Aris Glow','Próximamente','Edición limitada']
+    },
+    {
+      name:'Bright Scrub', brand:'Aris Glow', price:'$6.400',
+      imgBg:'#1a2547', emoji:'🌟',
+      skinType:'Información disponible próximamente', skinTypeIcon:'✨',
+      desc:'Este producto de Aris Glow estará disponible muy pronto. Consultanos por WhatsApp para más información o para reservar el tuyo.',
+      tags:['Aris Glow','Próximamente','Edición limitada']
+    }
+  ];
+
+  var pedidoProducts = [
+    {name:'La Mer Cream', brand:'La Mer', emoji:'🌊', origin:'EEUU', skinType:'Piel seca, muy seca y madura.', skinTypeIcon:'🌊', desc:'La crema más icónica del mundo. Regenera y transforma la piel con el exclusivo Miracle Broth. Para una piel visiblemente renovada y luminosa.', tags:['Anti-age','Regeneradora']},
+    {name:'Magic Cream', brand:'Charlotte Tilbury', emoji:'💄', origin:'Reino Unido', skinType:'Todo tipo de piel.', skinTypeIcon:'💄', desc:'Magic Cream con extractos botánicos. La favorita de celebrities y maquilladores profesionales alrededor del mundo.', tags:['Hidratante','Luminosidad']},
+    {name:'Facial Treatment Essence', brand:'SK-II', emoji:'🫧', origin:'Japón', skinType:'Todo tipo de piel. Especialmente piel opaca o con signos de envejecimiento.', skinTypeIcon:'🫧', desc:'Esencia con Pitera al 90%. El secreto de la piel translúcida de las geishas japonesas. Unifica el tono y afina la textura.', tags:['Pitera 90%','Anti-age']},
+    {name:'B-Hydra Intensive Hydration', brand:'Drunk Elephant', emoji:'🐘', origin:'EEUU', skinType:'Todo tipo de piel, incluida piel sensible.', skinTypeIcon:'🐘', desc:'Línea limpia y biocompatible. Sin los "Suspicious 6" ingredientes irritantes. Para todo tipo de piel, incluso la más reactiva.', tags:['Clean beauty','Sin irritantes']},
+    {name:'The Water Cream', brand:'Tatcha', emoji:'🌸', origin:'Japón', skinType:'Piel mixta y grasa.', skinTypeIcon:'🌸', desc:'Inspirado en rituales de belleza japoneses con arroz fermentado, seda y algas verdes. Hidratación sin peso.', tags:['Sin aceite','Ritual japonés']},
+    {name:'The Cream', brand:'Augustinus Bader', emoji:'⚗️', origin:'Alemania', skinType:'Todo tipo de piel. Especialmente piel madura o con cicatrices.', skinTypeIcon:'⚗️', desc:'Tecnología TFC8 desarrollada por el Prof. Bader. Activa el sistema de regeneración celular natural de la piel.', tags:['TFC8','Regeneradora']},
+    {name:'First Care Activating Serum', brand:'Sulwhasoo', emoji:'🌺', origin:'Corea', skinType:'Todo tipo de piel, especialmente piel madura o deshidratada.', skinTypeIcon:'🌺', desc:'Lujo coreano con ginseng, orquídea y jazmín. Holístico y eficaz para una piel renovada y equilibrada.', tags:['Ginseng','Anti-age']},
+    {name:'Ecological Compound', brand:'Sisley Paris', emoji:'🌹', origin:'Francia', skinType:'Todo tipo de piel.', skinTypeIcon:'🌹', desc:'Alta cosmética parisina con extractos de plantas. Lujo, eficacia y tradición francesa en cada aplicación.', tags:['Extractos botánicos','Lujo francés']}
+  ];
+
+  // All brands
+  function getAllBrands(){
+    var set = {};
+    skinProducts.forEach(function(p){set[p.brand]=true});
+    bodyProducts.forEach(function(p){set[p.brand]=true});
+    pedidoProducts.forEach(function(p){set[p.brand]=true});
+    return Object.keys(set).sort();
+  }
+
+  var activeFilter = 'todas';
+  var searchQuery = '';
+  var sortSkin = '';
+  var sortBody = '';
+  var currentProduct = null;
+
+  // Normalize text for search (ignore accents and case)
+  function normalizeText(str){
+    return (str||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  }
+
+  // localStorage helpers
+  function saveFilter(f){
+    try{ localStorage.setItem('arisGlow_filtroActivo', f); }catch(e){}
+  }
+  function loadFilter(){
+    try{
+      var f = localStorage.getItem('arisGlow_filtroActivo');
+      if(f) return f;
+    }catch(e){}
+    return 'todas';
+  }
+  function saveSearch(q){
+    try{ localStorage.setItem('arisGlow_busqueda', q); }catch(e){}
+  }
+  function loadSearch(){
+    try{
+      var q = localStorage.getItem('arisGlow_busqueda');
+      if(q) return q;
+    }catch(e){}
+    return '';
+  }
+
+  // Build filter pills
+  function buildFilters(){
+    var brands = getAllBrands();
+    var savedFilter = loadFilter();
+    // Validate saved filter exists in current brands
+    if(savedFilter !== 'todas' && brands.indexOf(savedFilter) === -1) savedFilter = 'todas';
+    activeFilter = savedFilter;
+    var html = '<button class="ag-pill'+(savedFilter==='todas'?' active':'')+'" data-brand="todas">✦ Todas las marcas</button>';
+    brands.forEach(function(b){
+      html += '<button class="ag-pill'+(savedFilter===b?' active':'')+'" data-brand="'+b+'">'+b+'</button>';
+    });
+    document.getElementById('filter-pills').innerHTML = html;
+    document.querySelectorAll('.ag-pill').forEach(function(pill){
+      pill.addEventListener('click', function(){
+        activeFilter = this.getAttribute('data-brand');
+        saveFilter(activeFilter);
+        document.querySelectorAll('.ag-pill').forEach(function(p){p.classList.remove('active')});
+        this.classList.add('active');
+        renderAll();
+      });
+    });
+  }
+
+  function filterList(list){
+    var filtered = list;
+    // Filter by brand
+    if(activeFilter !== 'todas'){
+      filtered = filtered.filter(function(p){return p.brand===activeFilter});
+    }
+    // Filter by search query
+    if(searchQuery){
+      var q = normalizeText(searchQuery);
+      filtered = filtered.filter(function(p){
+        return normalizeText(p.name).indexOf(q) !== -1 || normalizeText(p.brand).indexOf(q) !== -1;
+      });
+    }
+    return filtered;
+  }
+
+  function sortList(list, sortType){
+    if(!sortType) return list.slice();
+    var sorted = list.slice();
+    if(sortType === 'price-asc'){
+      sorted.sort(function(a,b){ return parsePrice(a.price) - parsePrice(b.price); });
+    } else if(sortType === 'price-desc'){
+      sorted.sort(function(a,b){ return parsePrice(b.price) - parsePrice(a.price); });
+    } else if(sortType === 'name-asc'){
+      sorted.sort(function(a,b){ return (a.name||'').localeCompare(b.name||''); });
+    } else if(sortType === 'name-desc'){
+      sorted.sort(function(a,b){ return (b.name||'').localeCompare(a.name||''); });
+    }
+    return sorted;
+  }
+
+  function parsePrice(priceStr){
+    var num = (priceStr||'').replace(/[^0-9]/g,'');
+    return num ? parseInt(num,10) : 0;
+  }
+
+  function countText(n){
+    return n>0 ? n+' producto'+(n!==1?'s':'') : '';
+  }
+
+  // Render product cards
+  function renderGrid(containerId, items, emptyId, countId, animate, sortType){
+    var filtered = filterList(items);
+    var sorted = sortList(filtered, sortType);
+    var grid = document.getElementById(containerId);
+    var empty = document.getElementById(emptyId);
+    var count = document.getElementById(countId);
+    count.textContent = countText(filtered.length);
+
+    function buildCards(){
+      if(sorted.length===0){
+        grid.innerHTML = '';
+        grid.classList.add('hidden');
+        empty.classList.remove('hidden');
+        return;
+      }
+      grid.classList.remove('hidden');
+      empty.classList.add('hidden');
+
+      grid.innerHTML = sorted.map(function(p){
+        var imgHtml;
+        if(p.img){
+          imgHtml = '<img src="'+p.img+'" alt="'+p.name+'" onerror="this.style.display=\'none\';this.parentElement.innerHTML=\'<span class=ag-emoji-fallback>'+p.emoji+'</span>\'">';
+        } else {
+          imgHtml = '<span class="ag-emoji-fallback">'+p.emoji+'</span>';
+        }
+        var newBadge = p.isNew ? '<span class="ag-badge-new">NUEVO</span>' : '';
+        return '<div class="ag-card'+(animate?' fading-in':'')+'" data-idx="'+items.indexOf(p)+'">'+
+          '<div class="ag-card-img" style="background:'+p.imgBg+'">'+imgHtml+newBadge+'</div>'+
+          '<div class="ag-card-body">'+
+            '<div class="ag-card-brand">'+p.brand+'</div>'+
+            '<div class="ag-card-name">'+p.name+'</div>'+
+            '<div class="ag-card-hint">Tocá para ver detalles</div>'+
+            '<div class="ag-card-footer">'+
+              '<span class="ag-price-pill">'+p.price+'</span>'+
+              '<span class="ag-card-view">Ver →</span>'+
+            '</div>'+
+          '</div>'+
+        '</div>';
+      }).join('');
+
+      grid.querySelectorAll('.ag-card').forEach(function(card){
+        card.addEventListener('click', function(){
+          var idx = parseInt(this.getAttribute('data-idx'));
+          openModal(items[idx]);
+        });
+      });
+    }
+
+    if(animate){
+      var existingCards = grid.querySelectorAll('.ag-card');
+      existingCards.forEach(function(c){c.classList.add('fading-out')});
+      setTimeout(buildCards, 100);
+    } else {
+      buildCards();
+    }
+  }
+
+  // Render carousel
+  function renderCarousel(){
+    var filtered = filterList(pedidoProducts);
+    var track = document.getElementById('carousel-track');
+    var wrap = document.getElementById('carousel-wrap');
+    var empty = document.getElementById('empty-pedido');
+    var cta = document.getElementById('pedido-cta');
+    var count = document.getElementById('count-pedido');
+    var pauseHint = document.querySelector('.ag-pause-hint');
+    var progressBar = document.getElementById('carousel-progress');
+    var progressBarBar = document.getElementById('carousel-progress-bar');
+    count.textContent = countText(filtered.length);
+
+    // Reset track classes and animation
+    track.classList.remove('animating','static','carousel-track-anim');
+    track.style.animation = 'none';
+    track.offsetHeight; // force reflow
+
+    if(filtered.length===0){
+      wrap.classList.add('hidden');
+      cta.classList.add('hidden');
+      if(progressBar) progressBar.classList.add('hidden');
+      empty.textContent = 'No hay productos de esta marca en Productos por Pedido';
+      empty.classList.remove('hidden');
+      return;
+    }
+    wrap.classList.remove('hidden');
+    cta.classList.remove('hidden');
+    empty.classList.add('hidden');
+
+    function cardHtml(p){
+      return '<div class="ag-pedido-card" data-idx="'+pedidoProducts.indexOf(p)+'">'+
+        '<div class="ag-pedido-card-img">'+p.emoji+'<span class="ag-pedido-badge">Pedido</span></div>'+
+        '<div class="ag-pedido-card-body">'+
+          '<div class="ag-pedido-card-name">'+p.name+'</div>'+
+          '<div class="ag-pedido-card-origin">📍 '+p.origin+'</div>'+
+          '<div class="ag-pedido-card-price">Por pedido</div>'+
+        '</div>'+
+      '</div>';
+    }
+
+    if(filtered.length < 4){
+      // Static layout — no animation
+      if(pauseHint) pauseHint.classList.add('hidden');
+      if(progressBar) progressBar.classList.add('hidden');
+      track.classList.add('static');
+      track.innerHTML = filtered.map(cardHtml).join('');
+    } else {
+      // Animated carousel with duplicated items
+      if(pauseHint) pauseHint.classList.remove('hidden');
+      if(progressBar) progressBar.classList.remove('hidden');
+      var duration = Math.max(filtered.length * 3.5, 20);
+      track.innerHTML = filtered.concat(filtered).map(cardHtml).join('');
+      track.style.animation = 'scrollCards '+duration+'s linear infinite';
+      track.classList.add('animating','carousel-track-anim');
+      if(progressBarBar) progressBarBar.style.animation = 'progressBar '+duration+'s linear infinite';
+    }
+
+    track.querySelectorAll('.ag-pedido-card').forEach(function(card){
+      card.addEventListener('click', function(){
+        var idx = parseInt(this.getAttribute('data-idx'));
+        openModal(pedidoProducts[idx]);
+      });
+    });
+  }
+
+  var isInitialRender = true;
+
+  function renderAll(){
+    var animate = !isInitialRender;
+    renderGrid('grid-skin', skinProducts, 'empty-skin', 'count-skin', animate, sortSkin);
+    renderGrid('grid-body', bodyProducts, 'empty-body', 'count-body', animate, sortBody);
+    renderCarousel();
+    isInitialRender = false;
+  }
+
+  // Modal
+  var modalOverlay = document.getElementById('modal-overlay');
+  var modalEl = document.getElementById('modal');
+
+  function openModal(p){
+    currentProduct = p;
+    var imgWrap = document.getElementById('modal-img');
+    if(p.img){
+      imgWrap.style.background = p.imgBg || '#f5f0eb';
+      imgWrap.innerHTML = '<img src="'+p.img+'" alt="'+p.name+'" onerror="this.style.display=\'none\';this.parentElement.innerHTML=\'<span class=ag-emoji-big>'+p.emoji+'</span>\'">';
+    } else {
+      imgWrap.style.background = 'linear-gradient(135deg,#1a2547,#0a1020)';
+      imgWrap.innerHTML = '<span class="ag-emoji-big">'+p.emoji+'</span>';
+    }
+
+    document.getElementById('modal-brand').innerHTML = (p.brand || '') + (p.isNew ? '<span class="ag-modal-badge-new">NUEVO</span>' : '');
+    document.getElementById('modal-name').textContent = p.name;
+    document.getElementById('modal-price').textContent = p.price;
+
+    var originEl = document.getElementById('modal-origin');
+    originEl.innerHTML = p.origin ? '<div class="ag-modal-origin-badge">📍 '+p.origin+' — Importado por pedido</div>' : '';
+
+    var skintypeEl = document.getElementById('modal-skintype');
+    if(p.skinType){
+      skintypeEl.innerHTML = '<div class="ag-modal-skintype">'+
+        '<span class="ag-modal-skintype-icon">'+(p.skinTypeIcon||'🌿')+'</span>'+
+        '<div><div class="ag-modal-skintype-label">Tipo de piel recomendado</div>'+
+        '<div class="ag-modal-skintype-value">'+p.skinType+'</div></div>'+
+      '</div>';
+    } else {
+      skintypeEl.innerHTML = '';
+    }
+
+    document.getElementById('modal-desc').innerHTML = (p.desc||'').replace(/\n\n/g,'<br><br>');
+    document.getElementById('modal-tags').innerHTML = (p.tags||[]).map(function(t){
+      return '<span class="ag-modal-tag">'+t+'</span>';
+    }).join('');
+
+    modalOverlay.classList.remove('closing');
+    modalEl.classList.remove('closing');
+    modalOverlay.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeModal(){
+    modalOverlay.classList.add('closing');
+    modalEl.classList.add('closing');
+    setTimeout(function(){
+      modalOverlay.classList.remove('open','closing');
+      modalEl.classList.remove('closing');
+      document.body.style.overflow = '';
+      currentProduct = null;
+    }, 180);
+  }
+
+  modalOverlay.addEventListener('click', function(e){
+    if(e.target === this) closeModal();
+  });
+  document.getElementById('modal-close').addEventListener('click', closeModal);
+  document.getElementById('modal-close-btn').addEventListener('click', closeModal);
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  document.getElementById('modal-wa-btn').addEventListener('click', function(){
+    if(!currentProduct) return;
+    var msg = 'Hola! Quisiera consultar sobre '+currentProduct.name+' de '+currentProduct.brand+' - Aris Glow';
+    window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg), '_blank');
+  });
+
+  // Header scroll effect
+  var header = document.getElementById('ag-header');
+  var backTop = document.getElementById('back-top');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 10){
+      header.classList.add('scrolled');
+    } else {
+      header.classList.remove('scrolled');
+    }
+    // Back to top visibility
+    if(window.scrollY > 400){
+      backTop.classList.add('visible');
+    } else {
+      backTop.classList.remove('visible');
+    }
+  }, {passive:true});
+
+  // Back to top click
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // Search input
+  var searchInput = document.getElementById('search-input');
+  var savedSearch = loadSearch();
+  if(savedSearch){
+    searchInput.value = savedSearch;
+    searchQuery = savedSearch;
+  }
+  searchInput.addEventListener('input', function(){
+    searchQuery = this.value.trim();
+    saveSearch(searchQuery);
+    renderAll();
+  });
+
+  // Sort selects
+  document.getElementById('sort-skin').addEventListener('change', function(){
+    sortSkin = this.value;
+    renderGrid('grid-skin', skinProducts, 'empty-skin', 'count-skin', true, sortSkin);
+  });
+  document.getElementById('sort-body').addEventListener('change', function(){
+    sortBody = this.value;
+    renderGrid('grid-body', bodyProducts, 'empty-body', 'count-body', true, sortBody);
+  });
+
+  // Init
+  buildFilters();
+  renderAll();
+})();
+</script>
+</body>
+</html>
